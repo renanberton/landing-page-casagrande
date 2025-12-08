@@ -956,6 +956,16 @@ body {
         grid-template-columns: 1fr;
         gap: 15px;
     }
+
+    .aula-magna-festa {
+        margin: 0 auto;
+        border-radius: 0;
+        padding: 40px 0;
+    }
+
+    .investment {
+        padding: 50px 0;
+    }
     
     .aula-magna-card.span-3 {
         grid-column: span 1;
@@ -963,10 +973,16 @@ body {
 
     .aula-magna-oferta {
         width: 100%;
+        gap: 0;
     }
     
     .problem-grid {
         grid-template-columns: 1fr;
+    }
+
+    .solution-box p {
+        line-height: normal;
+        text-align: center;
     }
 
     .problem-item {
@@ -976,6 +992,10 @@ body {
         justify-content: center;
         align-items: center;
         padding: 20px;
+    }
+
+    .problem-icon {
+        display: none;
     }
 
     .problem-item p {
@@ -1014,10 +1034,12 @@ body {
     
     .urgency-title {
         font-size: 1.5rem;
+        margin-bottom: 0;
     }
     
     .urgency-text {
         font-size: 1.2rem;
+        margin-bottom: 0;
     }
     
     .aula-magna-investment-card {
@@ -1051,13 +1073,13 @@ body {
     }
     
     .container {
-        padding: 0 15px;
+        padding: 0 15px !important;
     }
 
     .proof-text, .proof-final {
         text-align: justify;
         width: 100%;
-        font-size: 1rem;
+        font-size: 1.2rem;
     }
 
     .step {
@@ -1066,6 +1088,7 @@ body {
 
     .step-number {
         font-size: 2.5rem;
+        display: none;
     }
 
     .step h3 {
@@ -1097,6 +1120,7 @@ body {
     
     .oferta-preco {
         font-size: 1.5rem;
+        line-height: normal;
     }
     
     .festa-title {
@@ -1142,12 +1166,13 @@ body {
     }
     
     .aula-magna-final-text {
-        font-size: 1rem;
+        font-size: 1.2rem;
+        text-align: justify;
     }
 }
 
 .aula-magna-cta-section a {
-    margin: 50px 0 50px 0;
+    margin: 30px 0 30px 0;
 }
 
 @media (max-width: 320px) {
@@ -1279,4 +1304,117 @@ h1, h2, h3, h4 {
     .hero-subtitle { font-size: 1.2rem; }
     .section-header h2 { font-size: 2rem; }
     .p-base, .p-lg, .module-description { font-size: 1.1rem; }
+}
+
+.sublinhado {
+  color: #fff;
+  text-decoration-line: underline;
+  text-decoration-color: #fff;
+  text-decoration-thickness: 2px; /* espessura */
+  text-underline-offset: 4px;     /* distância do texto */  
+}
+
+.negrito {
+  font-weight: bold;
+}
+
+.img-garantia {
+    width: 150px;
+    height: 150px;
+}
+
+/* ===============================
+   FINAL CTA — MELHORIA DE INTERFACE
+   (SEM ALTERAR CONTEÚDO)
+   =============================== */
+
+.aula-magna-final-cta {
+  margin: 40px auto;
+}
+
+.aula-magna-final-cta .cta-content {
+  background: linear-gradient(
+    135deg,
+    #111 0%,
+    #1a1a1a 50%,
+    #0b0b0b 100%
+  );
+  border-radius: 24px;
+  padding: 60px 40px;
+  box-shadow:
+    0 20px 60px rgba(0,0,0,0.7),
+    inset 0 0 0 1px rgba(255,255,255,0.06);
+  max-width: 900px;
+  margin: 0 auto;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Glow decorativo sutil */
+.aula-magna-final-cta .cta-content::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    circle at top,
+    rgba(233,154,0,0.25),
+    transparent 70%
+  );
+  pointer-events: none;
+}
+
+/* Título */
+.aula-magna-final-cta .urgency-title {
+  font-size: 2.3rem;
+  font-weight: 900;
+  text-align: center;
+  margin-bottom: 25px;
+  letter-spacing: -0.5px;
+}
+
+/* Texto */
+.aula-magna-final-cta .urgency-text {
+  font-size: 1.4rem;
+  line-height: 1.7;
+  text-align: center;
+  margin: 0 auto 40px;
+  max-width: 650px;
+  opacity: 0.95;
+}
+
+/* CTA */
+.aula-magna-final-cta .cta-button {
+  margin: 0 auto;
+  font-size: 1.3rem;
+  padding: 20px 55px;
+  border-radius: 60px;
+  box-shadow:
+    0 0 25px rgba(57,255,20,0.6),
+    0 15px 35px rgba(0,0,0,0.8);
+}
+
+/* Hover mais impactante */
+.aula-magna-final-cta .cta-button:hover {
+  transform: scale(1.05);
+  box-shadow:
+    0 0 35px rgba(57,255,20,0.9),
+    0 20px 45px rgba(0,0,0,0.9);
+}
+
+/* ===============================
+   MOBILE
+   =============================== */
+@media (max-width: 768px) {
+  .aula-magna-final-cta .cta-content {
+    padding: 40px 25px;
+  }
+
+  .aula-magna-final-cta .urgency-title {
+    font-size: 1.7rem;
+  }
+
+  .aula-magna-final-cta .urgency-text {
+    font-size: 1.2rem;
+    text-align: center;
+  }
 }
