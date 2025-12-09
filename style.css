@@ -539,7 +539,7 @@ body {
     color: var(--dark);
     margin: 0;
     font-style: normal;
-    min-height: 250px;
+    min-height: 150px;    
 }
 
 .review-footer {
@@ -1098,6 +1098,10 @@ body {
 
     .step p {
         font-size: 1.2rem;
+    }
+
+    .review-text {
+        min-height: 200px;
     }
 }
 
