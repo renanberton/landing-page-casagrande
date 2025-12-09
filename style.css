@@ -539,7 +539,7 @@ body {
     color: var(--dark);
     margin: 0;
     font-style: normal;
-    min-height: 100px;
+    min-height: 250px;
 }
 
 .review-footer {
@@ -896,7 +896,7 @@ body {
 .dev-footer {
     width: 100%;
     padding: 25px 0;
-    background: var(--primary);
+    background-color: var(--gray-dark);
     display: flex;
     justify-content: center;
     align-items: center;
@@ -904,7 +904,7 @@ body {
 
 .dev-footer .footer-content {
     font-family: "Roboto", sans-serif;
-    color: var(--light);
+    color: var(--light);    
     font-size: 0.95rem;
     letter-spacing: 0.3px;
 }
@@ -1268,7 +1268,7 @@ h1, h2, h3, h4 {
 
 .hero-subtitle {
     font-size: 1.5rem;
-    font-weight: 300;
+    font-weight: 400;
     max-width: 800px;
     margin-top: 20px;
     opacity: 0.95;
